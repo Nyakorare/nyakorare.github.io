@@ -136,6 +136,13 @@ export const site = {
   /** Work history — newest first */
   experience: [
     {
+      company: "Physical Intelligence Inc.",
+      role: "Robot Operator",
+      dateRange: "September 2026 - Present",
+      duration: "Current",
+      image: "/images/pii.png",
+    },
+    {
       company: "Meralco",
       role: "IT Intern - CRS Dept. Tutuban Branch",
       dateRange: "Jan 2026 – April 2026",
